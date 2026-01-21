@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+
+# Virtual env
+venv/
+.env
+
+# OS
+.DS_Store

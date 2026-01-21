@@ -1,0 +1,102 @@
+/* General body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Buttons */
+.btn {
+    margin: 5px 2px;
+    padding: 6px 12px;
+    border-radius: 5px;
+    border: 1px solid #007bff;
+    background-color: #fff;
+    color: #007bff;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Email item in mailbox */
+.email-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    cursor: pointer;
+    border: 1px solid #e0e0e0;
+    transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+.email-item:hover {
+    background-color: #e8f4ff;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Read/Unread background */
+.email-item.read {
+    background-color: #f0f0f0;
+}
+.email-item.unread {
+    background-color: #ffffff;
+}
+
+/* Compose view */
+#compose-view {
+    max-width: 800px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* Compose form fields */
+#compose-form input,
+#compose-form textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* Textarea styling */
+#compose-form textarea {
+    min-height: 300px;
+    resize: vertical;
+}
+
+/* Email view (single email) */
+#email-view {
+    max-width: 800px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+#email-view p {
+    margin: 6px 0;
+}
+
+/* Timestamp gray */
+#email-view strong + span,
+.email-item div span {
+    color: gray;
+    font-size: 0.9em;
+}
+
+/* Archive / Reply buttons spacing */
+#email-view button {
+    margin-top: 10px;
+    margin-right: 10px;
+}
